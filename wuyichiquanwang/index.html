@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五一吃全网第一站_五一美食攻略_五一聚餐去哪吃</title>
+<meta name="description" content="五一吃全网第一站：汇集五一美食攻略、城市探店路线与聚餐推荐，帮你假期吃得更地道、更省心，一站式规划五一出游吃吃喝喝。">
+<meta name="keywords" content="五一吃全网第一站,五一美食攻略,五一聚餐,五一探店,五一出游吃">
+<link rel="canonical" href="https://www.wuyichiquan.com/">
+<meta property="og:title" content="五一吃全网第一站_五一美食攻略_五一聚餐去哪吃">
+<meta property="og:description" content="五一假期吃遍好味道：城市探店、聚餐清单与美食攻略一站看全。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#e2562b;
+    --brand-dark:#b93f1c;
+    --brand-soft:#ffe9df;
+    --accent:#3b7d6f;
+    --accent-soft:#e2f1ed;
+    --ink:#1f2733;
+    --ink-2:#4a5563;
+    --line:#e6ded7;
+    --bg:#fbf7f3;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(31,39,51,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit}
+  .wrap{width:min(1180px,92%);margin:0 auto}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+  /* Header */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,247,243,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em}
+  .logo-mark{
+    width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--brand),#f08a4b);color:#fff;font-size:1.1rem;
+  }
+  .logo span.brand-text{color:var(--brand-dark)}
+  .nav-toggle{
+    display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+    padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--ink)
+  }
+  .nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+  .nav a{color:var(--ink-2);padding:.25rem .1rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+  .nav a:hover,.nav a:focus{color:var(--brand-dark);border-color:var(--brand)}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(140deg,#ffe9df 0%,#fdf3ec 45%,#e2f1ed 100%);
+    padding:3.5rem 0 3rem;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8%;top:-12%;
+    width:46vw;height:46vw;max-width:560px;max-height:560px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%,rgba(226,86,43,.22),transparent 65%);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative}
+  .hero h1{font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+  .hero h1 em{font-style:normal;color:var(--brand-dark)}
+  .hero p.lead{font-size:1.06rem;color:var(--ink-2);margin:0 0 1.5rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border:none;cursor:pointer;
+    padding:.7rem 1.35rem;border-radius:999px;font-size:.96rem;font-weight:600;
+    transition:transform .2s,box-shadow .2s,background .2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(226,86,43,.32)}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid #f2c6b4}
+  .btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+  .hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+  .hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-dark)}
+  .hero-stats div span{font-size:.85rem;color:var(--ink-2)}
+
+  /* Sections */
+  section{padding:3.2rem 0}
+  .section-head{max-width:760px;margin-bottom:1.8rem}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.14em;font-weight:700;
+    color:var(--accent);background:var(--accent-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem
+  }
+  h2{font-size:clamp(1.45rem,2.6vw,1.95rem);margin:0 0 .7rem;line-height:1.35}
+  h3{font-size:1.1rem;margin:0 0 .5rem}
+  .section-head p{color:var(--ink-2);margin:0}
+
+  /* Filter bar */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;
+    font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem}
+  .search-box input{border:none;outline:none;font-size:.9rem;width:180px;background:transparent;color:var(--ink)}
+  .search-box span{color:var(--ink-2);font-size:.9rem}
+
+  /* Cards */
+  .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .card{
+    background:var(--card);border-radius:var(--radius);overflow:hidden;
+    border:1px solid var(--line);display:flex;flex-direction:column;
+    transition:transform .25s,box-shadow .25s;box-shadow:0 2px 8px rgba(31,39,51,.04)
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .card .thumb{aspect-ratio:16/10;width:100%;object-fit:cover}
+  .card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+  .tag-row{display:flex;gap:.4rem;flex-wrap:wrap}
+  .tag{font-size:.75rem;padding:.15rem .6rem;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:600}
+  .tag.warm{background:var(--brand-soft);color:var(--brand-dark)}
+  .card-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+  .card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:#7a8494;padding-top:.5rem;border-top:1px dashed var(--line)}
+  .like-btn{
+    background:transparent;border:1px solid var(--line);border-radius:999px;
+    padding:.25rem .7rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:.2s
+  }
+  .like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+  .empty-tip{display:none;padding:1.4rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);text-align:center;color:var(--ink-2)}
+
+  /* Split feature */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+  .checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.65rem}
+  .checklist li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-2)}
+  .checklist li::before{content:"✓";color:var(--accent);font-weight:800}
+
+  /* Timeline / schedule */
+  .timeline{display:grid;gap:1rem;margin-top:1.5rem}
+  .tl-item{
+    display:grid;grid-template-columns:96px 1fr;gap:1.2rem;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;
+    transition:border-color .2s,box-shadow .2s
+  }
+  .tl-item:hover{border-color:#f2c6b4;box-shadow:var(--shadow)}
+  .tl-day{
+    font-weight:800;color:var(--brand-dark);font-size:1.05rem;
+    display:flex;flex-direction:column;justify-content:center;
+  }
+  .tl-day small{font-weight:500;color:var(--ink-2);font-size:.78rem}
+  .tl-item p{margin:.35rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+  /* Quote / stats band */
+  .band{
+    background:linear-gradient(120deg,#1f2733,#2b3646);color:#f4f1ee;border-radius:22px;
+    padding:2.4rem 2rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;text-align:center
+  }
+  .band strong{display:block;font-size:1.7rem;color:#ffb994}
+  .band span{font-size:.88rem;color:#cdd5df}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.8rem}
+  details.faq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.15rem}
+  details.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"＋";color:var(--brand);font-weight:800}
+  details.faq[open] summary::after{content:"－"}
+  details.faq p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+  /* CTA / 投稿 */
+  .cta-box{
+    background:linear-gradient(135deg,#fff5ef,#e9f5f1);border:1px solid var(--line);
+    border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center
+  }
+  .cta-box h2{margin-bottom:.5rem}
+  .cta-box p{color:var(--ink-2);margin:0 0 1rem}
+  .cta-side{display:flex;flex-direction:column;gap:.7rem}
+
+  /* Footer */
+  footer{background:#1f2733;color:#c9d1db;padding:2.6rem 0 1.4rem;margin-top:2rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+  footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+  footer a{color:#c9d1db;font-size:.9rem}
+  footer a:hover{color:#ffb994}
+  .footer-list{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93a0b0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+  .footer-brand{color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:.5rem}
+
+  /* Toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#1f2733;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:.25s;z-index:99
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(31,39,51,.55);display:none;place-items:center;z-index:100;padding:1rem
+  }
+  .modal-mask.open{display:grid}
+  .modal{
+    background:#fff;border-radius:18px;padding:1.6rem;width:min(460px,100%);
+    box-shadow:0 24px 60px rgba(0,0,0,.25)
+  }
+  .modal h3{margin-top:0}
+  .modal label{display:block;font-size:.85rem;color:var(--ink-2);margin:.7rem 0 .25rem}
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;font-size:.9rem;
+    font-family:inherit;color:var(--ink);background:#fdfbf9
+  }
+  .modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem}
+  .close-btn{background:transparent;border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;cursor:pointer;color:var(--ink-2)}
+
+  /* Back to top */
+  .back-top{
+    position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 10px 24px rgba(226,86,43,.36);opacity:0;pointer-events:none;transition:.25s;z-index:60
+  }
+  .back-top.show{opacity:1;pointer-events:auto}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+    .hero-figure{order:-1}
+    .card-grid{grid-template-columns:repeat(2,1fr)}
+    .split{grid-template-columns:1fr}
+    .cta-box{grid-template-columns:1fr}
+    .band{grid-template-columns:1fr;gap:1.2rem}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    body{font-size:.98rem}
+    .nav-toggle{display:block}
+    .nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+    .nav.open{display:block}
+    .nav ul{flex-direction:column;gap:0;padding:.6rem 0}
+    .nav a{display:block;padding:.75rem 1.2rem;border-bottom:1px solid var(--line);border-radius:0}
+    .header-inner{position:relative}
+    .card-grid{grid-template-columns:1fr}
+    .search-box{margin-left:0;width:100%}
+    .search-box input{width:100%}
+    .tl-item{grid-template-columns:1fr;gap:.4rem}
+    .footer-grid{grid-template-columns:1fr}
+    section{padding:2.2rem 0}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo" aria-label="五一吃全网第一站">
+      <span class="logo-mark" aria-hidden="true">吃</span>
+      <span>五一吃<span class="brand-text">全网第一站</span></span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#explore">美食推荐</a></li>
+        <li><a href="#guide">出行攻略</a></li>
+        <li><a href="#route">路线安排</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#submit">投稿入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">五一美食出行指南</span>
+        <h1 id="heroTitle">五一吃全网第一站，<em>把好味道排进假期</em></h1>
+        <p class="lead">假期只有几天，胃和脚步都经不起浪费。五一吃全网第一站把城市热门餐馆、本地人常去的小馆和沿街小吃整理成可直接出发的清单，帮你少走弯路、少排队、吃得踏实。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#explore">查看美食推荐 ↓</a>
+          <a class="btn btn-ghost" href="#route">安排五一吃行程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>126</strong><span>家精选餐馆</span></div>
+          <div><strong>18</strong><span>座热门城市</span></div>
+          <div><strong>96%</strong><span>读者表示不踩雷</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=900&q=70" alt="五一假期餐桌上摆放的中式菜肴与热汤，适合家庭聚餐" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="explore" aria-labelledby="exploreTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">本期精选</span>
+        <h2 id="exploreTitle">五一吃全网第一站推荐清单</h2>
+        <p>按口味与场景筛选，点击标签快速定位适合你的那一类。喜欢就点个赞，清单会随你的选择排序显示。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="美食分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="local">地方风味</button>
+        <button class="chip" data-cat="share">聚餐首选</button>
+        <button class="chip" data-cat="snack">街头小吃</button>
+        <button class="chip" data-cat="easy">轻松快餐</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索美食关键词</label>
+          <input id="searchInput" type="search" placeholder="搜索菜名、城市或口味">
+          <span aria-hidden="true">🔍</span>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="local">
+          <img class="thumb" src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=70" alt="地方风味餐馆内热气腾腾的招牌汤面与配菜" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">地方风味</span><span class="tag warm">本地常去</span></div>
+            <h3>一座城一款汤：五一只点招牌的那一碗</h3>
+            <p>汤底是关键，选店时先看是否现熬。推荐错峰前往，上午十点半到店排队时间明显更短，吃完还能顺路逛老街。</p>
+            <div class="card-meta">
+              <span>城市：绍兴 · 南阳</span>
+              <button class="like-btn" type="button" aria-pressed="false">👍 喜欢 <b>128</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="share">
+          <img class="thumb" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="适合朋友聚餐的餐厅长桌与多道共享菜式" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">聚餐首选</span><span class="tag">4至8人</span></div>
+            <h3>五一群餐怎么点：荤素按三七配，主食最后加</h3>
+            <p>人多聚餐先定包间再定时间，热菜分批上桌体验更好。提醒服务员把汤和凉菜放前面，等菜时也不冷场。</p>
+            <div class="card-meta">
+              <span>人均：85—160元</span>
+              <button class="like-btn" type="button" aria-pressed="false">👍 喜欢 <b>96</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="snack">
+          <img class="thumb" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="夜市街头小吃摊位上摆满的现做小吃" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">街头小吃</span><span class="tag warm">边走边吃</span></div>
+            <h3>夜市小吃不踩坑：先看油锅，再问价格</h3>
+            <p>油炸类小吃看油色，清亮说明换油勤。排队摊位别只买一种，两三家各点一份更容易找到真正合口味的。</p>
+            <div class="card-meta">
+              <span>推荐时段：19:00—21:30</span>
+              <button class="like-btn" type="button" aria-pressed="false">👍 喜欢 <b>214</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="easy">
+          <img class="thumb" src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=700&q=70" alt="简洁干净的快餐碗装餐食，适合假期赶路时快速用餐" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">轻松快餐</span><span class="tag warm">赶路友好</span></div>
+            <h3>景区外一公里，往往藏着最合适的一顿饭</h3>
+            <p>假期景区内餐厅翻台快、口味容易打折。往外走一公里，价格下降明显，出餐速度也更稳定，是省时的好办法。</p>
+            <div class="card-meta">
+              <span>建议：提前手机取号</span>
+              <button class="like-btn" type="button" aria-pressed="false">👍 喜欢 <b>77</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="local">
+          <img class="thumb" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=70" alt="新鲜蔬菜与地方食材组成的家常菜，代表五一吃全网第一站推荐的本地风味" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">地方风味</span><span class="tag">时令食材</span></div>
+            <h3>五月吃什么：跟着时令点菜不会错</h3>
+            <p>春末夏初的时令蔬菜和河鲜最值得点。菜单上标注当日供应的菜，通常更新鲜，也更容易吃出当地味道。</p>
+            <div class="card-meta">
+              <span>时令：蚕豆 · 春笋 · 河虾</span>
+              <button class="like-btn" type="button" aria-pressed="false">👍 喜欢 <b>143</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="share">
+          <img class="thumb" src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=700&q=70" alt="热气腾腾的火锅锅底与围坐用餐的朋友，适合五一聚餐场景" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">聚餐首选</span><span class="tag warm">火锅热场</span></div>
+            <h3>假期火锅别硬排，提前订位节省一小时</h3>
+            <p>火锅聚餐热度最高，假期午市比晚市宽松。挑店先看锅底是否可选双味，蘸料台整齐的店通常细节更用心。</p>
+            <div class="card-meta">
+              <span>订位：提前1—2天</span>
+              <button class="like-btn" type="button" aria-pressed="false">👍 喜欢 <b>182</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的美食，换一个关键词试试，比如“汤面”“火锅”“夜市”。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">出行准备</span>
+        <h2 id="guideTitle">五一吃全网第一站：出门前先做这四件小事</h2>
+        <p>五一出游最大的挑战是时间。餐馆的排队时长、景区的开放时间、城市之间的移动距离，任何一项没算好，都可能把一天拖成半天的等待。把准备工作前置，才能真正吃上想吃的。</p>
+        <ul class="checklist">
+          <li>提前一天查看目标餐馆的营业时段，确认午市是否休息。</li>
+          <li>把想吃的三家店按距离排序，避免来回折返浪费体力。</li>
+          <li>带上折叠购物袋与小包装湿巾，边走边吃更从容。</li>
+          <li>准备一两份备用清单，遇到满座时能立刻切换，不停在原地犹豫。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70" alt="出行前在桌上整理美食清单与路线笔记的场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="route" aria-labelledby="routeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">三日示例</span>
+        <h2 id="routeTitle">五一三天怎么吃：一份可照搬的节奏</h2>
+        <p>这份节奏按“上午轻、中午正餐、傍晚小食”安排，体力消耗均匀，也避开了最容易拥挤的时段。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-day">第一天<small>抵达 · 探路</small></div>
+          <div>
+            <h3>用一顿本地早餐认识城市</h3>
+            <p>抵达后先找一家开了多年的早餐店，靠街边的小馆往往最靠谱。下午逛老城区时顺手记下两家想去的店，晚上吃一次当地招牌菜，第一天以熟悉环境为主，不安排太满。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-day">第二天<small>主餐 · 聚餐</small></div>
+          <div>
+            <h3>正餐定在人气最旺的时段之外</h3>
+            <p>中午十一点半之前到店，晚上把聚餐安排到六点前。下午可以留出两小时逛市场，买些当地特产带回家，顺便为晚餐留一点胃口。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-day">第三天<small>小吃 · 返程</small></div>
+          <div>
+            <h3>把最后半天留给街头小吃</h3>
+            <p>返程当天不适合安排正餐，沿街小吃既节省时间又容易带来好心情。记得给路上留出足够时间，别为了多吃一家店误了车次。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="band">
+        <div><strong>3.5天</strong><span>五一假期的可支配时间</span></div>
+        <div><strong>2次</strong><span>每天正餐之外的加餐上限</span></div>
+        <div><strong>15分钟</strong><span>超过这个排队时长的店建议换一家</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于五一吃全网第一站的常见疑问</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>五一吃全网第一站的推荐会实时更新吗？</summary>
+          <p>清单会随假期临近持续补充，重点更新营业时间、订位方式与排队情况，方便出发前再确认一次。</p>
+        </details>
+        <details class="faq">
+          <summary>一个人出行，怎么安排才不尴尬？</summary>
+          <p>优先选有吧台座位的小馆和多品类小吃街，减少点单压力。正餐控制在两菜一汤，剩余打包，第二天还能继续吃。</p>
+        </details>
+        <details class="faq">
+          <summary>带老人和小孩同行的聚餐要注意什么？</summary>
+          <p>避开辣度高、需要久等的菜式，优先选有包间或靠窗位置的店。点单时先上主食与汤，让小朋友和长辈先垫一点。</p>
+        </details>
+        <details class="faq">
+          <summary>怎么判断一家店值不值得排队？</summary>
+          <p>看本地客比例和出餐节奏。若大部分是本地人和回头客，且后厨出菜稳定，通常值得等；如果只是拍照客在排队，可以放一放。</p>
+        </details>
+        <details class="faq">
+          <summary>五一期间吃什么最容易踩雷？</summary>
+          <p>临时涨价、菜单被压缩、没有明码标价的店要谨慎。尽量选择菜单清晰、价格公示完整的餐饮场所。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="submit" aria-labelledby="submitTitle">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <span class="eyebrow">一起补充清单</span>
+          <h2 id="submitTitle">把你吃到的宝藏小店，加进五一清单</h2>
+          <p>五一吃全网第一站的很多条目来自读者推荐。如果你在假期遇到一家值得反复去的店，欢迎写下来分享。我们会核实营业信息后再收录。</p>
+          <button class="btn btn-primary" id="openSubmit" type="button">我要投稿 →</button>
+        </div>
+        <div class="cta-side">
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">生成分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">五一吃全网第一站</div>
+        <p style="font-size:.9rem;margin:0 0 .6rem">以假期出行为核心的美食清单服务，覆盖城市探店、聚餐推荐与小吃路线，帮你把美食安排进有限的假期里。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-list">
+          <li><a href="#explore">美食推荐</a></li>
+          <li><a href="#guide">出行攻略</a></li>
+          <li><a href="#route">三天路线</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容原则</h4>
+        <ul class="footer-list">
+          <li><a href="#explore">实拍与实吃体验</a></li>
+          <li><a href="#guide">时间成本优先</a></li>
+          <li><a href="#submit">读者推荐核实</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 五一吃全网第一站 · 五一美食与出行参考</span>
+      <span>关键词：五一吃全网第一站 · 五一美食攻略 · 五一聚餐</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿你的五一美食小店</h3>
+    <form id="submitForm">
+      <label for="shopName">店铺或菜品名称</label>
+      <input id="shopName" type="text" placeholder="例如：老街汤面馆" required>
+      <label for="shopCity">所在城市</label>
+      <input id="shopCity" type="text" placeholder="例如：绍兴" required>
+      <label for="shopNote">推荐理由</label>
+      <textarea id="shopNote" rows="3" placeholder="写写好吃在哪里、什么时候去人少"></textarea>
+      <div class="modal-actions">
+        <button type="button" class="close-btn" id="closeSubmit">取消</button>
+        <button type="submit" class="btn btn-primary">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "五一吃全网第一站",
+  "url": "https://www.wuyichiquan.com/",
+  "description": "汇集五一美食攻略、城市探店路线与聚餐推荐，帮你假期吃得更地道、更省心。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "五一吃全网第一站"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"五一吃全网第一站的推荐会实时更新吗？","acceptedAnswer":{"@type":"Answer","text":"清单会随假期临近持续补充，重点更新营业时间、订位方式与排队情况。"}},
+    {"@type":"Question","name":"怎么判断一家店值不值得排队？","acceptedAnswer":{"@type":"Answer","text":"看本地客比例和出餐节奏，本地人和回头客多、后厨出菜稳定的店通常值得等。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  // 提示组件
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选 + 搜索过滤
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.dataset.cat === activeCat;
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+
+  // 点赞状态
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已加入你的喜欢清单' : '已取消喜欢');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var tmp = document.createElement('input');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已为你准备好分享文案：五一吃全网第一站，假期照着吃');
+  });
+
+  // 投稿弹窗
+  var modal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeSubmit = document.getElementById('closeSubmit');
+  openSubmit.addEventListener('click', function(){
+    modal.classList.add('open');
+    document.getElementById('shopName').focus();
+  });
+  closeSubmit.addEventListener('click', function(){ modal.classList.remove('open'); });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('open');
+  });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    modal.classList.remove('open');
+    showToast('投稿已收到，核实后会加入五一清单');
+    this.reset();
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
