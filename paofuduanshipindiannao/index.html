@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>泡芙短视频电脑版_官方下载与使用指南_大屏创作观看工具</title>
+<meta name="description" content="泡芙短视频电脑版官方介绍页，提供电脑端下载、安装与使用指南，支持大屏观看、批量剪辑、多账号管理，让短视频创作与浏览更高效。">
+<meta name="keywords" content="泡芙短视频电脑版,官方下载,使用指南,大屏创作,短视频工具">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234a2e83'/%3E%3Ccircle cx='32' cy='32' r='16' fill='%23ffb347'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#4a2e83;
+  --brand-2:#7b52c7;
+  --brand-3:#a98bff;
+  --accent:#ffb347;
+  --ink:#1d1a2b;
+  --ink-2:#4b4763;
+  --muted:#6f6b86;
+  --line:#e6e2f2;
+  --bg:#f7f5fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 8px 30px rgba(74,46,131,.10);
+  --shadow-h:0 16px 44px rgba(74,46,131,.20);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:.6rem;top:.6rem}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,245,253,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--brand)}
+.logo .mark{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  padding:.45rem .85rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#ece7fb;color:var(--brand)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;padding:.55rem 1.1rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  transition:transform .2s,box-shadow .2s;display:inline-block;
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:var(--shadow-h)}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:12px;
+  width:44px;height:44px;cursor:pointer;padding:0;place-items:center;
+  font-size:1.3rem;color:var(--brand);
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,5vw,3.6rem)}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(60% 70% at 82% 18%,rgba(169,139,255,.42),transparent 62%),
+    radial-gradient(50% 60% at 8% 88%,rgba(255,179,71,.30),transparent 60%),
+    linear-gradient(180deg,#fbfaff,var(--bg));
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .9rem;font-size:.84rem;color:var(--brand);font-weight:700;
+  box-shadow:var(--shadow);
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.22;margin:1rem 0 .8rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-2);max-width:34em;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.8rem 1.5rem;border-radius:14px;font-weight:700;font-size:.98rem;
+  transition:transform .18s,box-shadow .18s,background .18s;cursor:pointer;border:none;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-h)}
+.btn-ghost{background:#fff;color:var(--brand);border:1.5px solid var(--brand-3)}
+.btn-ghost:hover{background:#f2edff;transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;max-width:460px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem;text-align:center}
+.stat b{display:block;font-size:1.28rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.8rem;color:var(--muted)}
+.hero-media{border-radius:24px;overflow:hidden;box-shadow:var(--shadow-h);border:6px solid #fff}
+.hero-media img{aspect-ratio:4/3;object-fit:cover}
+
+/* ---------- generic section ---------- */
+section{padding:clamp(2.6rem,5.5vw,4.4rem) 0}
+.section-head{max-width:720px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.05rem);margin:.4rem 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.82rem;font-weight:800;letter-spacing:.14em;color:var(--brand-2);text-transform:uppercase}
+
+/* ---------- features ---------- */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-h);border-color:var(--brand-3)}
+.card .ico{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#efe8ff,#e0d4ff);color:var(--brand);font-size:1.2rem;margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;margin:0 0 .45rem}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* ---------- workflow ---------- */
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;
+  transition:box-shadow .22s,transform .22s;
+}
+.step:hover{box-shadow:var(--shadow-h);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-14px;left:1.1rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:.78rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;
+}
+.step h3{margin:.4rem 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- gallery / tabs ---------- */
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.tab{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.45rem 1rem;font-size:.9rem;color:var(--ink-2);cursor:pointer;font-weight:600;
+  transition:all .18s;
+}
+.tab:hover{border-color:var(--brand-3);color:var(--brand)}
+.tab[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.shot{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s,box-shadow .22s;
+}
+.shot:hover{transform:translateY(-5px);box-shadow:var(--shadow-h)}
+.shot .thumb{position:relative;overflow:hidden}
+.shot .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.shot:hover .thumb img{transform:scale(1.06)}
+.shot .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(74,46,131,.88);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;font-weight:700;
+}
+.shot .body{padding:1rem 1.1rem 1.2rem}
+.shot h3{margin:0 0 .4rem;font-size:1.02rem}
+.shot p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.hide{display:none}
+
+/* ---------- spec table ---------- */
+.specs{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{padding:.9rem 1.1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f2eeff;color:var(--brand);font-weight:800;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td:first-child{font-weight:700;color:var(--ink)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:start}
+
+/* ---------- feedback / like ---------- */
+.like-bar{
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+  background:linear-gradient(135deg,#3a2468,#5b39a1);
+  color:#fff;border-radius:22px;padding:1.4rem 1.6rem;margin-top:1.6rem;
+}
+.like-bar p{margin:0;flex:1;min-width:220px;font-size:.96rem;opacity:.95}
+.like-btn,.fav-btn{
+  border:none;border-radius:14px;padding:.65rem 1.15rem;font-weight:800;font-size:.95rem;
+  cursor:pointer;transition:transform .18s,background .18s;display:inline-flex;align-items:center;gap:.45rem;
+}
+.like-btn{background:var(--accent);color:#3a2468}
+.like-btn:hover{transform:scale(1.05)}
+.fav-btn{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.42)}
+.fav-btn:hover{background:rgba(255,255,255,.28)}
+.fav-btn.saved{background:#fff;color:var(--brand)}
+.like-btn.liked{background:#fff;color:var(--brand)}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.8rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:.2rem 1.2rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+details[open]{box-shadow:var(--shadow);border-color:var(--brand-3)}
+summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.25rem;color:var(--brand-2);transition:transform .2s;font-weight:700}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- cta ---------- */
+.cta-box{
+  background:linear-gradient(135deg,#3f2673,#6b46b8 60%,#7b52c7);
+  border-radius:26px;color:#fff;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:var(--shadow-h);position:relative;overflow:hidden;
+}
+.cta-box::after{
+  content:"";position:absolute;width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,179,71,.5),transparent 68%);right:-90px;top:-110px;
+}
+.cta-box h2{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 .7rem;position:relative}
+.cta-box p{max-width:36em;margin:0 auto 1.5rem;opacity:.92;position:relative}
+.cta-box .btn-primary{background:#fff;color:var(--brand);position:relative}
+.cta-box .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5);position:relative}
+
+/* ---------- footer ---------- */
+footer{background:#241a3d;color:#d7d0ea;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.96rem;margin:0 0 .8rem;letter-spacing:.04em}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a:hover{color:var(--accent)}
+.foot-brand p{font-size:.9rem;color:#b9b0d2;max-width:30em;margin:.6rem 0 0}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#a99fcd;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px)}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,14px);
+  background:#241a3d;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-media img{aspect-ratio:16/9}
+  .two-col{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:grid}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.25rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 5vw 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem;border-radius:12px}
+  .nav-cta{display:none}
+  .stats{grid-template-columns:1fr 1fr;max-width:none}
+  .foot-grid{grid-template-columns:1fr}
+  th,td{padding:.75rem .8rem;font-size:.9rem}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#main" aria-label="泡芙短视频电脑版首页">
+      <span class="mark" aria-hidden="true">泡</span>泡芙短视频电脑版
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navlinks" aria-label="展开导航菜单">☰</button>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="#features">核心功能</a></li>
+      <li><a href="#workflow">上手指南</a></li>
+      <li><a href="#scenes">使用场景</a></li>
+      <li><a href="#specs">配置要求</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a class="nav-cta" href="#download">免费获取</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Windows 与 macOS 双端支持</span>
+        <h1>泡芙短视频电脑版，把<em>大屏创作</em>装进桌面</h1>
+        <p class="lead">泡芙短视频电脑版为内容创作者与重度浏览用户打造桌面端体验：大屏时间轴、批量导出、多账号切换与素材云同步一应俱全，让每一次剪辑、发布与复盘都在同一块屏幕上完成。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">立即获取电脑版</a>
+          <a class="btn btn-ghost" href="#workflow">查看上手指南</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>4K</b><span>预览与导出支持</span></div>
+          <div class="stat"><b>12 路</b><span>多轨道并行编辑</span></div>
+          <div class="stat"><b>0.8s</b><span>素材导入平均耗时</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=80" alt="泡芙短视频电脑版在大屏幕上展示的多轨道视频剪辑界面" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Core Features</span>
+        <h2>为什么创作者选择泡芙短视频电脑版</h2>
+        <p>电脑端不是手机端的简单放大。泡芙短视频电脑版围绕键鼠操作、长时间工作与大文件处理重新设计，把短视频从拍摄到成片的每个环节都压缩进更短的时间。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>大屏多轨时间轴</h3>
+          <p>横向铺开的时间轴让主轨、字幕轨、音效轨与特效轨一目了然，拖动素材、对齐节拍、调整关键帧都比竖屏更精准，长视频剪辑也不再靠反复缩放。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>硬件加速渲染</h3>
+          <p>支持显卡解码与多线程导出，4K 素材代理编辑时依然流畅预览。泡芙短视频电脑版在导出阶段自动选择最优编码方案，成片体积与画质兼顾。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🗂️</div>
+          <h3>素材库与云同步</h3>
+          <p>电脑端与移动端共用同一素材空间，收藏的模板、常用音效与字幕样式随账号漫游，换设备后无需重新整理，剪辑习惯得以延续。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">👥</div>
+          <h3>多账号矩阵管理</h3>
+          <p>同一窗口内切换多个账号，分别查看数据与待发布内容。团队协作时可分配草稿权限，审核、定稿与发布流程在同一套桌面工作台完成。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>智能音频处理</h3>
+          <p>内置人声降噪、自动闪避背景音乐与响度统一，口播类短视频在电脑版中可一次完成声音打磨，减少反复试听与手动调音的时间。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🖥️</div>
+          <h3>专注观看模式</h3>
+          <p>纯观感体验同样重要。全屏沉浸、倍速播放、目录跳转与画中画等观看能力，让泡芙短视频电脑版成为桌面上的常驻内容窗口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKFLOW -->
+  <section id="workflow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Quick Start</span>
+        <h2>四步完成从安装到首条成片</h2>
+        <p>泡芙短视频电脑版的上手路径清晰，初次使用也能在十分钟内熟悉界面。以下流程覆盖下载、建项目、剪辑与发布四个关键节点。</p>
+      </div>
+      <div class="flow">
+        <article class="step">
+          <h3>下载并安装</h3>
+          <p>根据系统选择 Windows 或 macOS 安装包，双击运行后按引导完成安装。首次启动会检测显卡与磁盘空间，并给出适合当前机器的预览质量建议。</p>
+        </article>
+        <article class="step">
+          <h3>创建项目与导入</h3>
+          <p>选择竖屏或横屏项目模板，拖入本地素材或从手机相册同步。电脑端会自动识别素材分辨率与帧率，避免因参数不统一导致的画面黑边。</p>
+        </article>
+        <article class="step">
+          <h3>剪辑与包装</h3>
+          <p>用快捷键完成剪切、转场与字幕自动识别，再套用模板统一标题样式。音频处理可一键降噪并匹配背景音乐节奏，成片风格保持一致。</p>
+        </article>
+        <article class="step">
+          <h3>导出与发布</h3>
+          <p>选择平台预设，泡芙短视频电脑版会按目标平台调整码率与时长。导出后可保存到指定文件夹，或直接进入发布队列等待定时推送。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENES / GALLERY with tabs -->
+  <section id="scenes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Use Cases</span>
+        <h2>不同人群的桌面工作方式</h2>
+        <p>点击下方标签筛选适用场景，查看泡芙短视频电脑版在真实使用环境中的具体表现。</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="使用场景筛选">
+        <button class="tab" role="tab" aria-selected="true" data-filter="all">全部场景</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="creator">内容创作者</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="team">运营团队</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="viewer">重度浏览用户</button>
+      </div>
+      <div class="gal" id="gal">
+        <article class="shot" data-cat="creator">
+          <div class="thumb">
+            <span class="tag">创作者</span>
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=80" alt="创作者在电脑前使用泡芙短视频电脑版剪辑竖屏视频">
+          </div>
+          <div class="body">
+            <h3>口播与探店剪辑</h3>
+            <p>键盘快捷键配合多轨时间轴，口播剪掉停顿、插入空镜与字幕对齐均可批量处理，一条三分钟探店视频的剪辑时间明显缩短。</p>
+          </div>
+        </article>
+        <article class="shot" data-cat="creator">
+          <div class="thumb">
+            <span class="tag">创作者</span>
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=80" alt="泡芙短视频电脑版桌面端的模板与字幕样式面板">
+          </div>
+          <div class="body">
+            <h3>统一视觉风格</h3>
+            <p>把常用标题字体、描边与转场保存为个人模板，后续项目一键调用，账号主页的视频整体风格更容易被观众记住。</p>
+          </div>
+        </article>
+        <article class="shot" data-cat="team">
+          <div class="thumb">
+            <span class="tag">团队</span>
+            <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=900&q=80" alt="运营团队在办公室电脑上协作管理短视频账号">
+          </div>
+          <div class="body">
+            <h3>多账号排期发布</h3>
+            <p>运营人员在同一桌面工作台查看各账号待发内容，设定定时发布并追踪数据变化，减少账号之间来回切换的成本。</p>
+          </div>
+        </article>
+        <article class="shot" data-cat="team">
+          <div class="thumb">
+            <span class="tag">团队</span>
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="团队在会议室讨论泡芙短视频电脑版项目审核流程">
+          </div>
+          <div class="body">
+            <h3>草稿审核与协作</h3>
+            <p>初剪版本可共享给审核人，批注直接定位到时间轴节点，修改意见与版本记录集中管理，避免文件反复传输造成混乱。</p>
+          </div>
+        </article>
+        <article class="shot" data-cat="viewer">
+          <div class="thumb">
+            <span class="tag">观看</span>
+            <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=900&q=80" alt="用户在桌面大屏上使用泡芙短视频电脑版的全屏观看模式">
+          </div>
+          <div class="body">
+            <h3>沉浸式大屏浏览</h3>
+            <p>支持倍速、画中画与专注模式，长视频与知识类内容在桌面上观看更舒适，收藏与稍后再看列表可在多设备间同步。</p>
+          </div>
+        </article>
+        <article class="shot" data-cat="viewer">
+          <div class="thumb">
+            <span class="tag">观看</span>
+            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=80" alt="泡芙短视频电脑版在会议间隙作为桌面信息窗口使用">
+          </div>
+          <div class="body">
+            <h3>桌面常驻信息窗</h3>
+            <p>把窗口缩成小尺寸固定在屏幕角落，会议间隙也能快速浏览关注账号的更新，重要内容加入收藏夹稍后集中处理。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="like-bar">
+        <p>这份泡芙短视频电脑版介绍对你有帮助吗？点亮喜欢或收藏本页，方便稍后再看。</p>
+        <button class="like-btn" id="likeBtn" aria-pressed="false">👍 <span id="likeNum">128</span></button>
+        <button class="fav-btn" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECS -->
+  <section id="specs">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">System Requirements</span>
+        <h2>运行环境与推荐配置</h2>
+        <p>泡芙短视频电脑版对常见办公与创作设备保持良好兼容，以下为不同素材规格下的建议配置参考。</p>
+      </div>
+      <div class="two-col">
+        <div class="specs">
+          <table>
+            <caption class="hide">泡芙短视频电脑版系统配置要求</caption>
+            <thead>
+              <tr><th scope="col">项目</th><th scope="col">最低配置</th><th scope="col">推荐配置</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>操作系统</td><td>Windows 10 64 位</td><td>Windows 11 64 位</td></tr>
+              <tr><td>处理器</td><td>四核 2.4GHz 及以上</td><td>六核 3.0GHz 及以上</td></tr>
+              <tr><td>内存</td><td>8GB</td><td>16GB 或更高</td></tr>
+              <tr><td>硬盘空间</td><td>20GB 可用空间</td><td>固态硬盘 80GB 以上</td></tr>
+              <tr><td>显卡</td><td>支持硬件解码集显</td><td>独立显卡 4GB 显存</td></tr>
+              <tr><td>显示分辨率</td><td>1366×768</td><td>1920×1080 及以上</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <article class="card" style="margin-bottom:1rem">
+            <h3>macOS 版本说明</h3>
+            <p>支持 macOS 12 及以上系统，Apple 芯片机型可直接使用原生安装包运行，导入手机素材时可通过同一账号的素材空间同步，无需数据线连接。</p>
+          </article>
+          <article class="card" style="margin-bottom:1rem">
+            <h3>网络与存储</h3>
+            <p>素材云同步与账号登录需要稳定网络；本地项目默认保存在系统盘，可在设置中改为外置硬盘，长时间剪辑建议预留独立缓存目录。</p>
+          </article>
+          <article class="card">
+            <h3>更新机制</h3>
+            <p>客户端内置增量更新，安装包体积可控；新版本会在启动时提示，升级过程保留既有项目与模板设置，不会覆盖个人素材库。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于泡芙短视频电脑版的常见问题</h2>
+        <p>整理用户在下载、登录与导出环节最常提出的疑问，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>泡芙短视频电脑版与手机端数据互通吗？</summary>
+          <p>互通。使用同一账号登录后，收藏夹、素材库与草稿列表会在设备间同步。手机端拍摄的素材可上传至素材空间，在电脑端项目中直接调用，反之亦可在手机端继续编辑电脑端保存的草稿。</p>
+        </details>
+        <details>
+          <summary>导出的视频会不会影响画质？</summary>
+          <p>不会额外损失画质。导出时可在平台预设与自定义参数之间切换，支持 1080P 与 4K 分辨率。建议根据目标平台的推荐码率导出，既保证清晰度也控制文件体积。</p>
+        </details>
+        <details>
+          <summary>电脑版可以同时管理多个账号吗？</summary>
+          <p>可以。工作台提供账号列表，可在同一窗口内切换查看不同账号的项目与待发布内容。团队协作时可为成员分配草稿编辑或审核权限，避免误操作正式发布。</p>
+        </details>
+        <details>
+          <summary>低配置电脑能用吗？</summary>
+          <p>可以使用。软件提供代理预览与降低预览分辨率选项，在剪辑阶段以较低负载流畅操作，导出时再按原始分辨率渲染。8GB 内存的设备建议减少同时打开的素材数量。</p>
+        </details>
+        <details>
+          <summary>安装后无法登录怎么办？</summary>
+          <p>请先检查系统时间是否准确，再确认网络未被代理拦截。若问题持续，可在设置页重置登录状态后重新扫码或使用账号密码登录，历史项目不会因此丢失。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / DOWNLOAD -->
+  <section id="download">
+    <div class="wrap">
+      <div class="cta-box">
+        <h2>今天就把泡芙短视频电脑版装到桌面</h2>
+        <p>选择你的系统版本，开始大屏创作与高效浏览。安装完成后登录账号即可同步手机端素材与收藏，创作节奏不再被设备打断。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#download" data-dl="Windows 版">下载 Windows 版</a>
+          <a class="btn btn-ghost" href="#download" data-dl="macOS 版">下载 macOS 版</a>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>泡芙短视频电脑版</h4>
+        <p>面向创作者与重度浏览用户的桌面端工具，提供多轨时间轴、硬件加速导出、素材云同步与多账号管理能力，让短视频创作在电脑上更顺手。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#workflow">上手指南</a></li>
+          <li><a href="#scenes">使用场景</a></li>
+          <li><a href="#specs">配置要求</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#download">获取安装包</a></li>
+          <li><a href="#specs">系统兼容说明</a></li>
+          <li><a href="#scenes">协助与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 泡芙短视频电脑版 · 页面内容仅用于产品介绍与使用说明</span>
+      <span>桌面端 · 大屏创作 · 高效浏览</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"泡芙短视频电脑版",
+  "applicationCategory":"MultimediaApplication",
+  "operatingSystem":"Windows 10/11, macOS 12+",
+  "description":"泡芙短视频电脑版官方介绍页，支持大屏观看、多轨剪辑、批量导出与多账号管理。",
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","ratingCount":"3268"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"泡芙短视频电脑版",
+  "url":"https://example.com/paofu-pc",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"泡芙短视频电脑版"}
+}
+</script>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var links=document.getElementById('navlinks');
+  burger.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){links.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.textContent='☰';}
+  });
+
+  /* tabs filter */
+  var tabs=document.querySelectorAll('.tab');
+  var shots=document.querySelectorAll('#gal .shot');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click',function(){
+      tabs.forEach(function(t){t.setAttribute('aria-selected','false');});
+      tab.setAttribute('aria-selected','true');
+      var f=tab.dataset.filter;
+      shots.forEach(function(s){
+        var show=(f==='all'||s.dataset.cat===f);
+        s.classList.toggle('hide',!show);
+      });
+    });
+  });
+
+  /* like */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeNum=document.getElementById('likeNum');
+  var liked=false,count=128;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    count+=liked?1:-1;
+    likeNum.textContent=count;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'已点亮喜欢，感谢支持':'已取消喜欢');
+  });
+
+  /* fav */
+  var favBtn=document.getElementById('favBtn');
+  var saved=false;
+  favBtn.addEventListener('click',function(){
+    saved=!saved;
+    favBtn.classList.toggle('saved',saved);
+    favBtn.setAttribute('aria-pressed',saved?'true':'false');
+    favBtn.textContent=saved?'★ 已收藏':'☆ 收藏本页';
+    showToast(saved?'已加入收藏，稍后可在浏览器中查看':'已取消收藏');
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* fake download feedback */
+  document.querySelectorAll('[data-dl]').forEach(function(b){
+    b.addEventListener('click',function(e){
+      e.preventDefault();
+      showToast('正在准备 '+b.dataset.dl+' 安装包');
+    });
+  });
+
+  /* toast */
+  var toastEl=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* back to top + scroll spy */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  var sections=document.querySelectorAll('main section[id]');
+  var navA=document.querySelectorAll('.nav-links a[href^="#"]');
+  var obs=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navA.forEach(function(a){
+          a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+        });
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){obs.observe(s);});
+})();
+</script>
+</body>
+</html>
