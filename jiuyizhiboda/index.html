@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一直播打扑克_九一扑克直播平台_线上扑克对局直播</title>
+<meta name="description" content="九一直播打扑克，提供九一扑克直播平台在线对局直播、赛事回放与牌局解说，实时牌桌数据与玩家互动社区，助你掌握线上扑克直播对局。">
+<meta name="keywords" content="九一直播打扑克,九一扑克直播平台,线上扑克对局直播,扑克牌局解说,扑克直播赛事">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1d4b52">
+<meta property="og:title" content="九一直播打扑克_九一扑克直播平台_线上扑克对局直播">
+<meta property="og:description" content="九一直播打扑克，提供九一扑克直播平台在线对局直播、赛事回放与牌局解说，实时牌桌数据与玩家互动社区。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "九一直播打扑克",
+  "alternateName": "九一扑克直播平台",
+  "description": "九一直播打扑克是聚焦线上扑克对局直播的内容平台，提供牌局实时画面、赛事回放与专业牌桌解说。",
+  "url": "https://example.com/jiuyi-poker-live",
+  "areaServed": "CN",
+  "knowsAbout": ["九一直播打扑克","线上扑克对局直播","扑克牌局解说","扑克直播赛事"],
+  "sameAs": ["https://example.com/channel/poker"]
+}
+</script>
+<style>
+:root{
+  --primary:#1d4b52;
+  --primary-2:#2a6b73;
+  --accent:#d4763c;
+  --accent-soft:#f2d9c6;
+  --ink:#16262a;
+  --ink-2:#43585d;
+  --line:#dbe4e5;
+  --bg:#f4f7f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,38,42,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:76px;}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+ul{margin:0;padding:0;list-style:none;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(244,247,247,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--primary);letter-spacing:.5px;}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+nav.mainnav ul{display:flex;gap:1.4rem;align-items:center;}
+nav.mainnav a{font-size:.94rem;color:var(--ink-2);padding:.35rem .1rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{color:var(--primary);border-bottom-color:var(--accent);outline:none;}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;align-items:center;justify-content:center;color:var(--primary);font-size:1.2rem;
+}
+
+/* hero */
+.hero{position:relative;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);overflow:hidden;}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(60vw 40vw at 88% -10%,rgba(212,118,60,.16),transparent 70%),
+    radial-gradient(50vw 40vw at 5% 110%,rgba(29,75,82,.14),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:var(--accent-soft);color:#8a4a1e;font-size:.84rem;font-weight:600;padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);letter-spacing:-.5px;}
+.hero h1 span{color:var(--accent);}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.98rem,1.5vw,1.08rem);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.78rem 1.5rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(29,75,82,.25);}
+.btn-primary:hover{background:var(--primary-2);transform:translateY(-2px);}
+.btn-ghost{background:var(--card);color:var(--primary);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--primary-2);transform:translateY(-2px);}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2rem;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem .9rem;text-align:center;}
+.stat strong{display:block;font-size:clamp(1.15rem,2.2vw,1.6rem);color:var(--primary);}
+.stat span{font-size:.82rem;color:var(--ink-2);}
+
+/* section common */
+section{padding:clamp(2.2rem,5.5vw,4rem) 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+.section-head h2::after{content:"";display:block;width:54px;height:4px;border-radius:2px;background:var(--accent);margin-top:.7rem;}
+.section-head p{color:var(--ink-2);margin:.4rem 0 0;font-size:.98rem;}
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d8da;}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.06rem;margin-bottom:.45rem;}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin:0 0 .9rem;flex:1;}
+.tagline{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.7rem;}
+.tag{font-size:.74rem;font-weight:600;background:var(--bg);border:1px solid var(--line);color:var(--primary);border-radius:999px;padding:.16rem .6rem;}
+
+/* filter bar */
+.filterbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.45rem 1.05rem;
+  font-size:.87rem;color:var(--ink-2);transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary);}
+.chip[aria-pressed="true"],.chip.active{background:var(--primary);color:#fff;border-color:var(--primary);}
+.searchbox{display:flex;gap:.5rem;margin-left:auto;}
+.searchbox input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;background:var(--card);
+  min-width:190px;color:var(--ink);
+}
+.searchbox input:focus{outline:2px solid var(--primary-2);outline-offset:1px;border-color:transparent;}
+
+/* table */
+.tablecard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+table{width:100%;border-collapse:collapse;font-size:.92rem;}
+th,td{padding:.8rem .9rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:var(--bg);color:var(--primary);font-weight:700;font-size:.86rem;}
+tr:last-child td{border-bottom:none;}
+.pill{font-size:.75rem;border-radius:999px;padding:.15rem .55rem;font-weight:600;background:#e3efee;color:var(--primary);}
+.pill.hot{background:var(--accent-soft);color:#8a4a1e;}
+
+/* detail */
+.detail-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem;align-items:start;}
+.article-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.1rem,2.4vw,1.8rem);}
+.article-box h3{font-size:1.1rem;color:var(--primary);margin-top:1.3rem;}
+.article-box h3:first-child{margin-top:0;}
+.article-box p{color:var(--ink-2);font-size:.95rem;margin:.4rem 0 .9rem;}
+.quote{border-left:3px solid var(--accent);padding:.4rem 0 .4rem .9rem;color:var(--ink);background:var(--bg);border-radius:0 10px 10px 0;font-size:.93rem;}
+
+/* interaction card */
+.side-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;margin-bottom:1.1rem;}
+.side-box h3{font-size:1.02rem;margin-bottom:.7rem;color:var(--primary);}
+.interact-row{display:flex;flex-wrap:wrap;gap:.6rem;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:var(--bg);
+  border-radius:999px;padding:.5rem 1rem;font-size:.88rem;color:var(--ink-2);transition:all .2s;
+}
+.act-btn:hover{border-color:var(--primary-2);color:var(--primary);}
+.act-btn.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+.act-btn:focus-visible{outline:2px solid var(--primary-2);outline-offset:2px;}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;padding:.95rem 1.1rem;font-size:.96rem;font-weight:600;
+  color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:700;transition:transform .2s;}
+.faq-item.open .faq-q::after{content:"－";}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.92rem;}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--primary),#15383e);color:#e8f1f1;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.9rem);}
+.cta p{color:#c3d7d9;font-size:.95rem;}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4);}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.12);}
+.cta .btn-primary{background:var(--accent);box-shadow:0 8px 20px rgba(212,118,60,.35);}
+.cta .btn-primary:hover{background:#e08249;}
+
+/* footer */
+footer.site{background:#10262b;color:#b9cdd0;padding:clamp(1.8rem,4vw,2.8rem) 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+footer p{font-size:.88rem;margin:.35rem 0;line-height:1.8;}
+footer a{font-size:.88rem;color:#b9cdd0;}
+footer a:hover{color:#fff;text-decoration:underline;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#8ba3a7;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#10262b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;z-index:99;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.top-btn{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.05rem;display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(29,75,82,.32);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.top-btn.show{opacity:1;pointer-events:auto;}
+.top-btn:hover{transform:translateY(-3px);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,38,43,.6);display:none;place-items:center;z-index:120;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:var(--card);border-radius:18px;padding:1.5rem;width:min(480px,92vw);box-shadow:0 20px 50px rgba(0,0,0,.3);
+  max-height:80vh;overflow:auto;
+}
+.modal h3{font-size:1.1rem;color:var(--primary);margin-bottom:.7rem;}
+.modal ul{margin:.6rem 0;}
+.modal li{font-size:.9rem;color:var(--ink-2);padding:.3rem 0;border-bottom:1px dashed var(--line);}
+.modal li:last-child{border-bottom:none;}
+.modal-close{margin-top:1rem;width:100%;}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .detail-grid{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  nav.mainnav{
+    position:absolute;top:100%;left:0;right:0;background:var(--card);border-bottom:1px solid var(--line);
+    padding:.4rem 0 .8rem;display:none;box-shadow:var(--shadow);
+  }
+  nav.mainnav.open{display:block;}
+  nav.mainnav ul{flex-direction:column;gap:0;padding:0 1.1rem;}
+  nav.mainnav li{border-bottom:1px solid var(--line);}
+  nav.mainnav li:last-child{border-bottom:none;}
+  nav.mainnav a{display:block;padding:.75rem 0;border-bottom:none;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .g3,.g2{grid-template-columns:1fr;}
+  .searchbox{margin-left:0;width:100%;}
+  .searchbox input{flex:1;min-width:0;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+@media (max-width:420px){
+  .logo{font-size:1rem;}
+  .btn{padding:.7rem 1.15rem;font-size:.9rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="logo-mark">九</span>九一直播打扑克</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#shows">直播牌局</a></li>
+        <li><a href="#schedule">赛程时刻</a></li>
+        <li><a href="#guide">牌局解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">九一扑克直播平台 · 线上扑克对局直播</span>
+        <h1>九一直播打扑克，<span>看清每一手牌</span>的节奏</h1>
+        <p class="lead">九一直播打扑克把线上牌桌搬到你眼前：实时对局画面、逐手回顾、专业牌局解说与玩家弹幕互动，一个页面看清牌局流向。无论你想复盘一手翻牌圈缠斗，还是想跟着解说理解下注逻辑，都能在这里跟上节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shows">查看今日牌局</a>
+          <a class="btn btn-ghost" href="#guide">阅读牌局解析</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>128</strong><span>本周直播场次</span></div>
+          <div class="stat"><strong>16</strong><span>常驻解说席</span></div>
+          <div class="stat"><strong>24h</strong><span>牌局回放可取</span></div>
+          <div class="stat"><strong>46万</strong><span>累计观赛人次</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1511193311914-0346f16efe90?auto=format&fit=crop&w=900&q=70" alt="九一直播打扑克牌桌实景，玩家围坐进行线上扑克对局直播" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="shows" class="wrap">
+    <div class="section-head">
+      <h2>正在进行的九一直播打扑克牌局</h2>
+      <p>按牌桌类型筛选你感兴趣的对局，搜索框支持按牌桌名称或解说名字快速定位，输入即过滤。</p>
+    </div>
+
+    <div class="filterbar">
+      <button class="chip active" data-filter="all" aria-pressed="true">全部牌局</button>
+      <button class="chip" data-filter="cash" aria-pressed="false">现金桌</button>
+      <button class="chip" data-filter="tour" aria-pressed="false">锦标赛</button>
+      <button class="chip" data-filter="sit" aria-pressed="false">短牌桌</button>
+      <div class="searchbox">
+        <input type="search" id="showSearch" placeholder="搜索牌桌或解说…" aria-label="搜索牌桌或解说">
+      </div>
+    </div>
+
+    <div class="grid g3" id="showGrid">
+      <article class="card" data-type="cash" data-key="夜雨桌 林见青山">
+        <img src="https://images.unsplash.com/photo-1518899564141-9694c95b06bb?auto=format&fit=crop&w=700&q=70" alt="夜雨现金桌多人对局，九一直播打扑克直播间画面" loading="lazy">
+        <div class="card-body">
+          <div class="tagline"><span class="tag">现金桌</span><span class="tag">进行中</span></div>
+          <h3>夜雨现金桌 · 深筹码对局</h3>
+          <p>六人满座，盲注级别稳定，适合观察位置打法和转牌后的控池选择，解说林见青山全程同步拆解。</p>
+        </div>
+      </article>
+      <article class="card" data-type="tour" data-key="城市赛 苏屿">
+        <img src="https://images.unsplash.com/photo-1541278107931-e006523892df?auto=format&fit=crop&w=700&q=70" alt="城市扑克锦标赛决赛桌，牌面与筹码堆叠特写" loading="lazy">
+        <div class="card-body">
+          <div class="tagline"><span class="tag">锦标赛</span><span class="tag">决赛桌</span></div>
+          <h3>城市公开赛 · 决赛桌最后十人</h3>
+          <p>平均筹码低于20个大盲，压迫节奏明显。解说苏屿重点讲解收盲圈与短码全下的时机判断。</p>
+        </div>
+      </article>
+      <article class="card" data-type="sit" data-key="短牌 何舟">
+        <img src="https://images.unsplash.com/photo-1511193311914-0346f16efe90?auto=format&fit=crop&w=700&q=70" alt="短牌桌对局直播，九一扑克直播平台牌桌镜头" loading="lazy">
+        <div class="card-body">
+          <div class="tagline"><span class="tag">短牌桌</span><span class="tag">高波动</span></div>
+          <h3>短牌快桌 · 起手牌范围变化</h3>
+          <p>去掉2到5之后成牌概率明显上升，解说何舟用逐手回顾展示同花与顺子权重的调整思路。</p>
+        </div>
+      </article>
+      <article class="card" data-type="cash" data-key="子夜局 顾言">
+        <img src="https://images.unsplash.com/photo-1518899564141-9694c95b06bb?auto=format&fit=crop&w=700&q=70" alt="子夜现金桌玩家操作画面，线上扑克对局直播截屏" loading="lazy">
+        <div class="card-body">
+          <div class="tagline"><span class="tag">现金桌</span><span class="tag">深夜档</span></div>
+          <h3>子夜局 · 单挑轮换桌</h3>
+          <p>两人轮换对局，节奏快、信息密度高。解说顾言侧重单挑范围构建与河牌薄价值下注的取舍。</p>
+        </div>
+      </article>
+      <article class="card" data-type="tour" data-key="周赛 苗青">
+        <img src="https://images.unsplash.com/photo-1541278107931-e006523892df?auto=format&fit=crop&w=700&q=70" alt="周赛多桌同步直播，筹码与计时器界面展示" loading="lazy">
+        <div class="card-body">
+          <div class="tagline"><span class="tag">锦标赛</span><span class="tag">多桌同步</span></div>
+          <h3>周赛多桌同步 · 中段升盲</h3>
+          <p>同时直播三桌关键局，解说苗青多路切换，帮助观众理解升盲前后的策略切换与再入时机。</p>
+        </div>
+      </article>
+      <article class="card" data-type="sit" data-key="快餐桌 温白">
+        <img src="https://images.unsplash.com/photo-1511193311914-0346f16efe90?auto=format&fit=crop&w=700&q=70" alt="快餐短牌桌直播画面，九一直播打扑克晚间档" loading="lazy">
+        <div class="card-body">
+          <div class="tagline"><span class="tag">短牌桌</span><span class="tag">晚间档</span></div>
+          <h3>快餐桌 · 三十分钟一局</h3>
+          <p>每局时长固定，适合碎片时间观赛。解说温白用简洁语言串联翻前到摊牌的完整流程。</p>
+        </div>
+      </article>
+    </div>
+    <p id="showEmpty" style="display:none;color:var(--ink-2);font-size:.92rem;">没有匹配的牌局，换个关键词试试，例如“现金桌”“锦标赛”或解说名字。</p>
+  </section>
+
+  <section id="schedule" class="wrap">
+    <div class="section-head">
+      <h2>九一扑克直播平台赛程时刻</h2>
+      <p>以下为当周固定直播时段，方便你按自己的空闲安排观赛，回放一般在场次结束后半小时内可查。</p>
+    </div>
+    <div class="tablecard">
+      <table>
+        <thead>
+          <tr><th>时段</th><th>牌桌类型</th><th>代表场次</th><th>状态</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>19:30 - 22:00</td><td>现金桌</td><td>夜雨现金桌 · 深筹码对局</td><td><span class="pill hot">直播中</span></td></tr>
+          <tr><td>22:00 - 01:00</td><td>现金桌</td><td>子夜局 · 单挑轮换桌</td><td><span class="pill">待开播</span></td></tr>
+          <tr><td>20:00 - 23:30</td><td>锦标赛</td><td>城市公开赛 · 决赛桌</td><td><span class="pill">待开播</span></td></tr>
+          <tr><td>14:00 - 16:30</td><td>锦标赛</td><td>周赛多桌同步 · 中段升盲</td><td><span class="pill">已结束</span></td></tr>
+          <tr><td>21:00 - 22:30</td><td>短牌桌</td><td>短牌快桌 · 起手牌范围变化</td><td><span class="pill">待开播</span></td></tr>
+          <tr><td>22:30 - 24:00</td><td>短牌桌</td><td>快餐桌 · 三十分钟一局</td><td><span class="pill">待开播</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="guide" class="wrap">
+    <div class="section-head">
+      <h2>牌局解析与观赛观察</h2>
+      <p>把直播画面里最容易被忽略的细节讲清楚，让每一场九一直播打扑克都能变成一次可积累的经验。</p>
+    </div>
+
+    <div class="detail-grid">
+      <div class="article-box">
+        <h3>读位置，比读牌面更先一步</h3>
+        <p>在九一直播打扑克的现金桌镜头里，解说常常先讲位置再讲底牌。原因很简单：同样的起手牌，在按钮位和小盲位的价值并不相同。靠后的位置能获得更多关于对手强度的信息，于是能用更宽的起手范围进入翻牌圈，而不是被迫在信息劣势下做决定。</p>
+        <p>观看直播时不妨留意一个细节：当按钮位玩家面对三次下注选择跟注而不是弃牌，他通常是在用位置换信息。这类对局片段在牌局回放里被单独标记，方便你回看翻牌圈尺寸与后续下注频率是否匹配。</p>
+        <h3>锦标赛的升盲节奏如何改变打法</h3>
+        <p>与现金桌不同，锦标赛的核心限制来自不断抬升的盲注。在城市公开赛的直播中，进入决赛桌后平均筹码掉到二十个大盲上下，此时“等一手好牌”的代价变得非常高。九一直播打扑克的对局数据面板会同步显示平均筹码与剩余人数的变化，帮助观众判断场上正在发生的是收紧期还是压迫期。</p>
+        <p>当筹码深度不足时，许多决策会被简化为全下或弃牌，中等强度的牌反而需要更果断地出手。解说席会在升盲倒计时开始前给出提醒，让观众有时间调整自己的判断基准。</p>
+        <h3>短牌桌的概率直觉需要重新校准</h3>
+        <p>短牌桌去掉了低点数牌之后，成顺与成同花的概率同步上升，这让公共牌的威胁密度显著提高。很多在常规扑克中偏保守的下注习惯，放到短牌高波动环境中会显得过于被动。九一扑克直播平台的短牌镜头会给出手牌完成度提示，配合解说逐手回顾，能较快建立起对高波动牌局的适应。</p>
+        <p class="quote">看懂一手牌的过程，比看懂一次结果更值得花时间——这也是九一直播打扑克坚持逐手回顾的原因。</p>
+      </div>
+
+      <div>
+        <div class="side-box">
+          <h3>本篇看点</h3>
+          <ul style="font-size:.9rem;color:var(--ink-2);display:grid;gap:.45rem;">
+            <li>· 位置与起手范围的对应关系</li>
+            <li>· 锦标赛升盲前后的策略切换</li>
+            <li>· 短牌桌概率权重的重算方法</li>
+            <li>· 转牌控池与河牌薄价值判断</li>
+          </ul>
+        </div>
+
+        <div class="side-box">
+          <h3>为这篇解析点赞或收藏</h3>
+          <div class="interact-row">
+            <button class="act-btn" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">326</span></button>
+            <button class="act-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+            <button class="act-btn" id="shareBtn">📤 分享</button>
+          </div>
+        </div>
+
+        <div class="side-box">
+          <h3>解说席信息</h3>
+          <p style="font-size:.9rem;color:var(--ink-2);margin:0 0 .8rem;">林见青山、苏屿、何舟、顾言、苗青、温白，均为九一直播打扑克常驻解说，长期跟牌局回访与策略整理。</p>
+          <button class="act-btn" id="authorBtn">查看解说名单</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap">
+    <div class="section-head">
+      <h2>常见问题</h2>
+      <p>关于观看、回放与互动的几个高频疑问，点击问题展开答案。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">九一直播打扑克的牌局画面是实时的吗？</button>
+        <div class="faq-a"><p>是。常规档期的对局以实时画面呈现，牌桌数据面板与筹码变化同步刷新；结束后半小时内生成可逐手回看的牌局记录。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">错过直播还能看吗？</button>
+        <div class="faq-a"><p>可以。每场直播都会保留回放，重点牌局会被单独标注，方便直接跳到翻牌圈、转牌或河牌的关键决策段落。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">牌局解说适合什么水平的观众？</button>
+        <div class="faq-a"><p>入门到进阶都覆盖。入门档解说会解释下注次序与位置概念，进阶档则讨论范围构建与频率平衡，观众可按标签自选。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何参与弹幕互动与提问？</button>
+        <div class="faq-a"><p>开播期间可直接发送弹幕，解说席会挑选关于牌局走向的问题现场回应；非直播时段可在社区页留言，编辑会汇总成下期看点。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">短牌桌和常规牌桌的差别大吗？</button>
+        <div class="faq-a"><p>差别主要体现在成牌概率与波动幅度上。短牌桌成顺、成同花更容易，下注节奏更快，适合想看高频对抗的观众。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="wrap">
+    <div class="cta">
+      <div>
+        <h2>加入九一直播打扑克观赛社区</h2>
+        <p>每周固定档期、逐手牌局回顾、解说答疑与观众看点投票，都在这里汇总。把你的观赛时间交给我们安排，把注意力留给牌桌本身。</p>
+        <div class="hero-actions" style="margin-top:1.1rem;">
+          <a class="btn btn-primary" href="#shows">回到牌局列表</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+        </div>
+      </div>
+      <div>
+        <figure style="margin:0;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.18);">
+          <img src="https://images.unsplash.com/photo-1518899564141-9694c95b06bb?auto=format&fit=crop&w=600&q=70" alt="观赛社区玩家交流扑克对局细节的场景" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>九一直播打扑克</h4>
+        <p>专注线上扑克对局直播与牌局解析的内容平台，提供现金桌、锦标赛与短牌桌多类直播镜头，配合逐手回顾与解说答疑。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <p><a href="#shows">直播牌局</a></p>
+        <p><a href="#schedule">赛程时刻</a></p>
+        <p><a href="#guide">牌局解析</a></p>
+        <p><a href="#faq">常见问题</a></p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <p><a href="#shows">现金桌直播</a></p>
+        <p><a href="#shows">锦标赛决赛桌</a></p>
+        <p><a href="#shows">短牌快桌</a></p>
+        <p><a href="#join">观赛社区</a></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九一直播打扑克 · 九一扑克直播平台</span>
+      <span>页面更新时间：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">九一直播打扑克解说席</h3>
+    <ul>
+      <li>林见青山 · 现金桌深筹码对局，擅长位置与控池分析</li>
+      <li>苏屿 · 锦标赛决赛桌，收盲圈与短码全下时机</li>
+      <li>何舟 · 短牌桌，起手范围与成牌概率重算</li>
+      <li>顾言 · 单挑轮换桌，河牌薄价值下注取舍</li>
+      <li>苗青 · 多桌同步解说，升盲前后策略切换</li>
+      <li>温白 · 快餐短牌桌，翻前到摊牌全流程串联</li>
+    </ul>
+    <button class="btn btn-primary modal-close" id="modalClose">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  const toast = document.getElementById('toast');
+  let toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  const navToggle = document.getElementById('navToggle');
+  const mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    const open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainnav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 牌局筛选 + 搜索 */
+  const chips = document.querySelectorAll('.chip');
+  const cards = Array.prototype.slice.call(document.querySelectorAll('#showGrid .card'));
+  const searchInput = document.getElementById('showSearch');
+  const emptyTip = document.getElementById('showEmpty');
+  let currentFilter = 'all';
+
+  function applyFilter(){
+    const q = searchInput.value.trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(function(card){
+      const typeMatch = currentFilter === 'all' || card.dataset.type === currentFilter;
+      const key = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      const qMatch = !q || key.indexOf(q) > -1;
+      const show = typeMatch && qMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  const likeBtn = document.getElementById('likeBtn');
+  const likeCount = document.getElementById('likeCount');
+  let liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? 327 : 326;
+    showToast(liked ? '已标记为有用，感谢反馈' : '已取消标记');
+  });
+
+  /* 收藏 */
+  const favBtn = document.getElementById('favBtn');
+  let faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已加入收藏，可在回看时找到本文' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  const copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    const url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 分享提示 */
+  const shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('已生成分享提示，可发送给牌友一起看牌局');
+  });
+
+  /* 解说名单弹窗 */
+  const authorBtn = document.getElementById('authorBtn');
+  const authorModal = document.getElementById('authorModal');
+  const modalClose = document.getElementById('modalClose');
+  function openModal(){ authorModal.classList.add('show'); modalClose.focus(); }
+  function closeModal(){ authorModal.classList.remove('show'); authorBtn.focus(); }
+  authorBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  authorModal.addEventListener('click', function(e){ if(e.target === authorModal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && authorModal.classList.contains('show')) closeModal(); });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    const btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      const willOpen = !item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        const ob = other.querySelector('.faq-q');
+        ob.setAttribute('aria-expanded','false');
+      });
+      if(willOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  const topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); } else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
